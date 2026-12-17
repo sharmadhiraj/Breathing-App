@@ -1,11 +1,11 @@
 {
-  "name": "breathing_app",
-  "short_name": "breathing_app",
+  "name": "Breathing App",
+  "short_name": "Breathing",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#0175C2",
-  "theme_color": "#0175C2",
-  "description": "Breathe easy. Inhale. Exhale. Repeat.",
+  "background_color": "#630068",
+  "theme_color": "#630068",
+  "description": "Guided box breathing with adjustable pace, rounds and sound. Runs in the browser.",
   "orientation": "portrait-primary",
   "prefer_related_applications": false,
   "icons": [

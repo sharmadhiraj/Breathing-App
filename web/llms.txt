@@ -1,0 +1,27 @@
+# Breathing App
+
+> Guided box breathing app for Android, iOS and the web, built with Flutter, Bloc and Clean Architecture.
+
+## When to use
+
+Use it when: you want a small, tested Flutter reference for Clean Architecture with Bloc, get_it and go_router, or a
+simple breathing exercise timer.
+Not for: medical advice or a library you add as a dependency. It is an app, not a package.
+
+## Run
+
+`flutter pub get`, then `flutter run`. Checks: `flutter analyze`, `flutter test`.
+
+## Structure
+
+- `lib/core`: theme, router, dependency injection, storage, shared widgets.
+- `lib/features/setup`: breathing settings, advanced per-phase timing, persistence.
+- `lib/features/session`: the session bloc, the one second clock, the chime.
+- `lib/features/finish`: completion screen.
+- `lib/features/theme`: light and dark mode.
+
+## Links
+
+- [Live demo](https://sharmadhiraj.github.io/Breathing-App/)
+- [README](https://github.com/sharmadhiraj/Breathing-App/blob/main/README.md)
+- [CHANGELOG](https://github.com/sharmadhiraj/Breathing-App/blob/main/CHANGELOG.md)
