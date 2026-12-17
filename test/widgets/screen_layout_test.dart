@@ -145,6 +145,16 @@ void main() {
     }
   }
 
+  testWidgets("screens survive a zero height window", (tester) async {
+    await pumpScreen(
+      tester,
+      (_) => FinishScreen(onStartAgain: () {}, onBackToSetup: () {}),
+      brightness: Brightness.light,
+      size: const Size(375, 0),
+    );
+    expect(tester.takeException(), isNull);
+  });
+
   testWidgets("finish screen offers back to home on wide layouts", (
     tester,
   ) async {

@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:breathing_app/core/layout/app_breakpoints.dart';
 import 'package:breathing_app/features/theme/presentation/widgets/theme_toggle_button.dart';
 import 'package:flutter/material.dart';
@@ -55,7 +57,9 @@ class ScreenFrame extends StatelessWidget {
             vertical: 16,
           ),
           child: ConstrainedBox(
-            constraints: BoxConstraints(minHeight: constraints.maxHeight - 32),
+            constraints: BoxConstraints(
+              minHeight: math.max(0, constraints.maxHeight - 32),
+            ),
             child: Center(
               child: ConstrainedBox(
                 constraints: BoxConstraints(maxWidth: maxWidth),
