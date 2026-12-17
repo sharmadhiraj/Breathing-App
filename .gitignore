@@ -48,3 +48,19 @@ linux/flutter/generated_plugin_registrant.cc
 linux/flutter/generated_plugin_registrant.h
 windows/flutter/generated_plugin_registrant.cc
 windows/flutter/generated_plugin_registrant.h
+# Kept complete by wb project gitignore
+.history/
+.flutter-plugins
+*.jks
+*.keystore
+key.properties
+keystore.properties
+keystore-archive/
+*.p8
+*.p12
+*.mobileprovision
+*service-account*.json
+play-store-key.json
+.env
+.env.*
+!.env.example
