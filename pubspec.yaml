@@ -18,6 +18,7 @@ dependencies:
   go_router: ^18.2.1
   shared_preferences: ^2.5.6
   material_ui: ^1.14.0
+  url_launcher: ^6.3.3
 
 dev_dependencies:
   bloc_test: ^10.0.1

@@ -2,14 +2,16 @@ import 'package:breathing_app/core/constants/app_assets.dart';
 import 'package:breathing_app/core/layout/app_breakpoints.dart';
 import 'package:breathing_app/core/theme/app_colors.dart';
 import 'package:breathing_app/core/theme/app_text_styles.dart';
+import 'package:breathing_app/core/widgets/credit_footer.dart';
 import 'package:breathing_app/core/widgets/pill_button.dart';
 import 'package:breathing_app/core/widgets/screen_frame.dart';
 import 'package:breathing_app/features/setup/domain/entities/breathing_settings.dart';
 import 'package:breathing_app/features/setup/presentation/bloc/setup_bloc.dart';
 import 'package:breathing_app/features/setup/presentation/bloc/setup_state.dart';
 import 'package:breathing_app/features/setup/presentation/widgets/settings_card.dart';
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SetupScreen extends StatelessWidget {
   const SetupScreen({required this.onStart, super.key});
@@ -33,6 +35,7 @@ class SetupScreen extends StatelessWidget {
               iconAsset: AppAssets.breathIcon,
               onPressed: () => onStart(state.settings),
             ),
+            if (kIsWeb) ...[const SizedBox(height: 16), const CreditFooter()],
           ],
         ),
       ),
