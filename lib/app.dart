@@ -4,7 +4,7 @@ import 'package:breathing_app/core/theme/app_theme.dart';
 import 'package:breathing_app/core/widgets/sky/sky_background.dart';
 import 'package:breathing_app/features/theme/domain/entities/app_theme_mode.dart';
 import 'package:breathing_app/features/theme/presentation/cubit/theme_cubit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 

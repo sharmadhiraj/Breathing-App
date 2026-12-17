@@ -1,7 +1,7 @@
 import 'package:breathing_app/core/theme/app_colors.dart';
 import 'package:breathing_app/core/theme/app_text_styles.dart';
 import 'package:breathing_app/features/session/domain/entities/breathing_phase.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class PhaseCaption extends StatelessWidget {
   const PhaseCaption({required this.phase, super.key});

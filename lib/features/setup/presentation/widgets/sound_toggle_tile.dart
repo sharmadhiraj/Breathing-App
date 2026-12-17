@@ -1,5 +1,5 @@
 import 'package:breathing_app/features/setup/presentation/widgets/setting_section_header.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SoundToggleTile extends StatelessWidget {
   const SoundToggleTile({

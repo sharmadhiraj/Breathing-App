@@ -1,7 +1,7 @@
 import 'package:breathing_app/core/theme/app_colors.dart';
 import 'package:breathing_app/core/widgets/pausable_animation.dart';
 import 'package:breathing_app/features/session/presentation/bloc/session_state.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SessionProgressBar extends StatelessWidget {
   const SessionProgressBar({required this.state, super.key});

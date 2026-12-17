@@ -1,7 +1,7 @@
 import 'package:breathing_app/core/theme/app_colors.dart';
 import 'package:breathing_app/core/theme/app_text_styles.dart';
 import 'package:breathing_app/features/setup/domain/entities/phase_durations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class PhaseStepperRow extends StatelessWidget {
   const PhaseStepperRow({

@@ -3,7 +3,7 @@ import 'dart:math';
 import 'package:breathing_app/core/constants/app_assets.dart';
 import 'package:breathing_app/core/layout/app_breakpoints.dart';
 import 'package:breathing_app/core/widgets/sky/sky_decorations_painter.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SkyBackground extends StatelessWidget {
   const SkyBackground({required this.child, super.key});

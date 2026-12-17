@@ -7,7 +7,7 @@ import 'package:breathing_app/features/session/presentation/bloc/session_event.d
 import 'package:breathing_app/features/session/presentation/screens/session_screen.dart';
 import 'package:breathing_app/features/setup/presentation/bloc/setup_bloc.dart';
 import 'package:breathing_app/features/setup/presentation/screens/setup_screen.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 

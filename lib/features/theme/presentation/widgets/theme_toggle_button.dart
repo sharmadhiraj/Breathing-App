@@ -1,7 +1,7 @@
 import 'package:breathing_app/core/constants/app_assets.dart';
 import 'package:breathing_app/core/widgets/round_icon_button.dart';
 import 'package:breathing_app/features/theme/presentation/cubit/theme_cubit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class ThemeToggleButton extends StatelessWidget {

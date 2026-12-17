@@ -6,7 +6,7 @@ import 'package:breathing_app/features/session/presentation/bloc/session_bloc.da
 import 'package:breathing_app/features/session/presentation/bloc/session_event.dart';
 import 'package:breathing_app/features/session/presentation/bloc/session_state.dart';
 import 'package:breathing_app/features/session/presentation/widgets/session_progress_bar.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SessionControls extends StatelessWidget {

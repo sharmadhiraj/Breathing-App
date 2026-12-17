@@ -8,7 +8,7 @@ import 'package:breathing_app/features/session/presentation/bloc/session_state.d
 import 'package:breathing_app/features/session/presentation/widgets/breathing_bubble.dart';
 import 'package:breathing_app/features/session/presentation/widgets/phase_caption.dart';
 import 'package:breathing_app/features/session/presentation/widgets/session_controls.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SessionScreen extends StatelessWidget {

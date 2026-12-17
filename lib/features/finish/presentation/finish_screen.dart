@@ -4,7 +4,7 @@ import 'package:breathing_app/core/theme/app_colors.dart';
 import 'package:breathing_app/core/theme/app_text_styles.dart';
 import 'package:breathing_app/core/widgets/pill_button.dart';
 import 'package:breathing_app/core/widgets/screen_frame.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:lottie/lottie.dart';
 
 class FinishScreen extends StatelessWidget {

@@ -2,7 +2,7 @@ import 'package:breathing_app/core/theme/app_colors.dart';
 import 'package:breathing_app/features/setup/domain/entities/phase_durations.dart';
 import 'package:breathing_app/features/setup/presentation/widgets/phase_stepper_row.dart';
 import 'package:breathing_app/features/setup/presentation/widgets/setting_section_header.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AdvancedTimingSection extends StatelessWidget {
   const AdvancedTimingSection({

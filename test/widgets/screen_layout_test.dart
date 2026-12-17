@@ -15,7 +15,7 @@ import 'package:breathing_app/features/theme/data/theme_repository_impl.dart';
 import 'package:breathing_app/features/theme/domain/usecases/load_theme_mode.dart';
 import 'package:breathing_app/features/theme/domain/usecases/save_theme_mode.dart';
 import 'package:breathing_app/features/theme/presentation/cubit/theme_cubit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 

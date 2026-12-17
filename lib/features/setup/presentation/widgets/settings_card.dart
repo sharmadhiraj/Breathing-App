@@ -5,7 +5,7 @@ import 'package:breathing_app/features/setup/presentation/bloc/setup_event.dart'
 import 'package:breathing_app/features/setup/presentation/widgets/advanced_timing_section.dart';
 import 'package:breathing_app/features/setup/presentation/widgets/option_section.dart';
 import 'package:breathing_app/features/setup/presentation/widgets/sound_toggle_tile.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SettingsCard extends StatelessWidget {

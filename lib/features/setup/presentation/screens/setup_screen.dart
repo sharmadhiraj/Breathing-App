@@ -8,7 +8,7 @@ import 'package:breathing_app/features/setup/domain/entities/breathing_settings.
 import 'package:breathing_app/features/setup/presentation/bloc/setup_bloc.dart';
 import 'package:breathing_app/features/setup/presentation/bloc/setup_state.dart';
 import 'package:breathing_app/features/setup/presentation/widgets/settings_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class SetupScreen extends StatelessWidget {

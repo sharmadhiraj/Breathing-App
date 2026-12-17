@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:breathing_app/core/layout/app_breakpoints.dart';
 import 'package:breathing_app/features/theme/presentation/widgets/theme_toggle_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ScreenFrame extends StatelessWidget {
   const ScreenFrame({
