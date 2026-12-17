@@ -70,3 +70,8 @@ lib/
 ## License
 
 MIT, see [LICENSE](LICENSE). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+---
+
+Built by Dhiraj Sharma, a mobile developer who has worked with Flutter since its early days and is now exploring AI for development. Let's connect on
+[LinkedIn](https://www.linkedin.com/in/dhiraj-sharma-84b7ba138/).
