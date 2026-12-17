@@ -66,7 +66,6 @@ lib/
 - Chime: Pixabay (Pixabay Content License).
 - Finish animation: LottieFiles (free license).
 - Fonts: Quicksand and Lato (SIL Open Font License).
-- Design: the Figma file supplied with the original brief.
 
 ## License
 

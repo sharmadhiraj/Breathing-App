@@ -2,7 +2,7 @@
 
 ## 1.0.0
 
-Full rewrite on Clean Architecture with Bloc, a real dark theme and a sky background that follows the Figma design.
+Full rewrite on Clean Architecture with Bloc, a real dark theme and a sky background.
 
 ### Added
 
